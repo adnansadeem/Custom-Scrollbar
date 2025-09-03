@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+     background: rgb(116, 116, 116);
+}
+
+.card{
+    width: 700px;
+    background: #ccc;
+    padding: 20px;
+    margin: 20px;
+    font-family: sans-serif;
+    line-height: 28px;
+
+}
+
+/* scroll bar */
+
+::-webkit-scrollbar{
+    background-color: transparent;
+    width: 10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: white;
+    border-radius: 100px;
+    /* border: 1px solid black; */
+/* https://grabient.com/HQFgjGA0oBw5ZgAYQkgWicAzCArNNgGzybBhLYZZ4BMA7NcHVGdnktBVcnvOUXpA?style=linearGradient&steps=3&angle=45 */
+
+background: linear-gradient(45deg, rgba(35, 212, 253, 1.000) 0.000%, rgba(58, 152, 240, 1.000) 50.000%, rgba(183, 33, 255, 1.000) 100.000%)
+
+ 
+
+}
